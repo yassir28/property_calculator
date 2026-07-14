@@ -1,0 +1,4 @@
+backend/core/vendor/
+backend/core/.env
+backend/core/database/database.sqlite
+.DS_Store

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Property Investment Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+<div class="page-header">
+  <h1>Property Investment Calculator</h1>
+  <button id="resetBtn" class="reset-btn">Reset to example case</button>
+</div>
+
+<div class="grid">
+  <section>
+    <h2>Object and purchase</h2>
+    <div class="field">
+      <span class="field-label">Purchase price&nbsp;<span class="info" tabindex="0" data-tip="The property's asking/purchase price, before extra costs like tax, notary and broker.">!</span></span>
+      <input type="range" id="purchase_price" min="20000" max="500000" step="1000" value="99000">
+      <output id="out_purchase_price"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">Size m²&nbsp;<span class="info" tabindex="0" data-tip="Living area of the apartment in square meters.">!</span></span>
+      <input type="range" id="size_sqm" min="10" max="200" step="0.5" value="29">
+      <output id="out_size_sqm"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">Cold rent €/m²&nbsp;<span class="info" tabindex="0" data-tip="Monthly cold rent (Kaltmiete) per m² — rent before utilities/service charges.">!</span></span>
+      <input type="range" id="cold_rent_per_sqm" min="4" max="25" step="0.1" value="14.5">
+      <output id="out_cold_rent_per_sqm"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">State (Bundesland)&nbsp;<span class="info" tabindex="0" data-tip="Pick the state the property is in to auto-fill acquisition costs from its property transfer tax (Grunderwerbsteuer) plus typical notary/broker costs. Choose 'Custom' to set the % manually.">!</span></span>
+      <select id="state_select">
+        <option value="">Custom (manual %)</option>
+        <option value="5.0">Baden-Württemberg</option>
+        <option value="3.5">Bayern</option>
+        <option value="6.0">Berlin</option>
+        <option value="6.5">Brandenburg</option>
+        <option value="5.0">Bremen</option>
+        <option value="5.5">Hamburg</option>
+        <option value="6.0">Hessen</option>
+        <option value="6.0">Mecklenburg-Vorpommern</option>
+        <option value="5.0">Niedersachsen</option>
+        <option value="6.5">Nordrhein-Westfalen</option>
+        <option value="5.0">Rheinland-Pfalz</option>
+        <option value="6.5">Saarland</option>
+        <option value="5.5">Sachsen</option>
+        <option value="5.0">Sachsen-Anhalt</option>
+        <option value="6.5">Schleswig-Holstein</option>
+        <option value="5.0">Thüringen</option>
+      </select>
+    </div>
+    <div class="field">
+      <span class="field-label">Acquisition costs %&nbsp;<span class="info" tabindex="0" data-tip="Extra costs on top of the purchase price: property transfer tax, notary, land registry and broker fee combined.">!</span></span>
+      <input type="range" id="acquisition_cost_pct" min="4" max="15" step="0.1" value="9.1">
+      <output id="out_acquisition_cost_pct"></output>
+    </div>
+  </section>
+
+  <section>
+    <h2>Financing</h2>
+    <div class="field">
+      <span class="field-label">Equity&nbsp;<span class="info" tabindex="0" data-tip="Cash you pay from your own pocket — the part of the purchase not covered by the bank loan.">!</span></span>
+      <input type="range" id="equity" min="0" max="200000" step="500" value="19000">
+      <output id="out_equity"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">Interest % p.a.&nbsp;<span class="info" tabindex="0" data-tip="Annual interest rate charged on the mortgage loan.">!</span></span>
+      <input type="range" id="interest_pct" min="0.5" max="8" step="0.1" value="4.0">
+      <output id="out_interest_pct"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">Tilgung % p.a.&nbsp;<span class="info" tabindex="0" data-tip="Annual principal repayment rate — how fast you pay down the loan on top of interest.">!</span></span>
+      <input type="range" id="tilgung_pct" min="0.5" max="8" step="0.1" value="2.0">
+      <output id="out_tilgung_pct"></output>
+    </div>
+  </section>
+
+  <section>
+    <h2>Running costs</h2>
+    <div class="field">
+      <span class="field-label">Non-recoverable costs €/mo&nbsp;<span class="info" tabindex="0" data-tip="Monthly building costs (Hausgeld) that cannot be passed on to the tenant, e.g. management/administration fees.">!</span></span>
+      <input type="range" id="non_recoverable_costs" min="0" max="200" step="1" value="45">
+      <output id="out_non_recoverable_costs"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">Maintenance €/mo&nbsp;<span class="info" tabindex="0" data-tip="Monthly reserve set aside for repairs and upkeep of the unit/building.">!</span></span>
+      <input type="range" id="maintenance_monthly" min="0" max="200" step="1" value="30">
+      <output id="out_maintenance_monthly"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">Vacancy %&nbsp;<span class="info" tabindex="0" data-tip="Expected share of time the unit sits empty without a paying tenant.">!</span></span>
+      <input type="range" id="vacancy_pct" min="0" max="20" step="0.5" value="4.0">
+      <output id="out_vacancy_pct"></output>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tax</h2>
+    <div class="field">
+      <span class="field-label">Building share %&nbsp;<span class="info" tabindex="0" data-tip="Portion of the purchase price attributed to the building rather than the land — only this part can be depreciated for tax.">!</span></span>
+      <input type="range" id="building_share_pct" min="50" max="100" step="1" value="80">
+      <output id="out_building_share_pct"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">AfA rate %&nbsp;<span class="info" tabindex="0" data-tip="Annual depreciation rate (Absetzung für Abnutzung) applied to the building value, deductible against rental income.">!</span></span>
+      <input type="range" id="afa_rate_pct" min="1" max="5" step="0.1" value="2.0">
+      <output id="out_afa_rate_pct"></output>
+    </div>
+    <div class="field">
+      <span class="field-label">Marginal tax rate %&nbsp;<span class="info" tabindex="0" data-tip="Your personal income tax rate on the last euro earned — determines the tax effect of rental profit or loss.">!</span></span>
+      <input type="range" id="marginal_tax_rate_pct" min="0" max="45" step="1" value="42">
+      <output id="out_marginal_tax_rate_pct"></output>
+    </div>
+  </section>
+</div>
+
+<div class="results" id="results"></div>
+
+<div class="chart-legend">
+  <span class="legend-item"><i class="legend-swatch solid"></i>Your equity in the property</span>
+  <span class="legend-item"><i class="legend-swatch dashed"></i>Remaining debt</span>
+</div>
+<canvas id="chart" height="240"></canvas>
+</div>
+
+<div id="bubble" class="bubble">💬</div>
+<div id="assistantPanel" class="assistant-panel hidden">
+  <div class="assistant-header">
+    Assistant <button id="closeAssistant">×</button>
+  </div>
+  <div class="assistant-actions">
+    <button id="btnInterpret">Interpret this result</button>
+    <button id="btnDueDiligence">Due diligence questions (DE)</button>
+  </div>
+  <div id="assistantOutput" class="assistant-output"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
