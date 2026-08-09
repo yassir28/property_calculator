@@ -2,10 +2,44 @@
 body {
   font-family: system-ui, sans-serif;
   background: #111; color: #eee;
-  margin: 0; padding: 24px 16px 120px;
-  display: flex; justify-content: center;
+  margin: 0; padding: 88px 16px 120px;
+  display: flex; flex-direction: column; align-items: center;
 }
 .page { width: 100%; max-width: 940px; }
+
+.navbar {
+  background-color: #3b82f6;
+  position: fixed; top: 0; left: 0; right: 0;
+  height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 32px;
+  color: #f8fafc;
+  z-index: 50;
+}
+.navbar .brand { font-weight: bold; font-size: 1.25rem; color: #fff; text-decoration: none; }
+.nav-links { display: flex; align-items: center; gap: 24px; }
+.nav-links a { color: #f8fafc; text-decoration: none; font-size: 14px; }
+.nav-links a:hover { text-decoration: underline; }
+
+.site-footer {
+  width: 100%;
+  background: #fff; color: #111;
+  padding: 32px 16px;
+  margin-top: 40px;
+}
+.footer-inner { max-width: 940px; margin: 0 auto; text-align: center; }
+.footer-brand {
+  display: inline-block; font-size: 1.25rem; font-weight: 600;
+  color: #111; text-decoration: none;
+}
+.footer-tagline { margin: 16px auto; max-width: 560px; color: #6b7280; font-size: 14px; }
+.footer-links {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 24px;
+  list-style: none; margin: 0 0 16px; padding: 0;
+}
+.footer-links a { color: #111; text-decoration: none; font-size: 14px; }
+.footer-links a:hover { text-decoration: underline; }
+.footer-copyright { font-size: 13px; color: #6b7280; }
 
 .page-header {
   display: flex; align-items: center; justify-content: space-between;
@@ -133,7 +167,9 @@ select {
 .assistant-output { white-space: pre-wrap; font-size: 13px; color: #ccc; }
 
 @media (max-width: 640px) {
-  body { padding: 16px 12px 100px; }
+  body { padding: 76px 12px 100px; }
+  .navbar { padding: 0 16px; }
+  .nav-links { gap: 14px; }
   .page-header { flex-direction: column; align-items: stretch; gap: 10px; }
   h1 { text-align: center; font-size: 20px; }
   .grid { grid-template-columns: 1fr; gap: 4px 0; padding: 16px; }

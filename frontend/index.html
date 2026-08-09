@@ -6,7 +6,15 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="page">
+<header class="navbar">
+  <a href="/" class="brand">Property Calculator</a>
+  <nav class="nav-links">
+    <a href="#top">Calculator</a>
+    <a href="https://github.com/yassir28/property_calculator" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<div class="page" id="top">
 <div class="page-header">
   <h1>Property Investment Calculator</h1>
   <button id="resetBtn" class="reset-btn">Reset to example case</button>
@@ -125,6 +133,21 @@
 </div>
 <canvas id="chart" height="240"></canvas>
 </div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="/" class="footer-brand">Property Calculator</a>
+    <p class="footer-tagline">
+      Model purchase price, financing, running costs and tax to see cash flow, yield
+      and equity growth for a rental property before you buy.
+    </p>
+    <ul class="footer-links">
+      <li><a href="#top">Calculator</a></li>
+      <li><a href="https://github.com/yassir28/property_calculator" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+    <span class="footer-copyright">© 2026 Property Calculator. All rights reserved.</span>
+  </div>
+</footer>
 
 <div id="bubble" class="bubble">💬</div>
 <div id="assistantPanel" class="assistant-panel hidden">
