@@ -1,0 +1,22 @@
+kategorie,merkmal,zu_abschlag_pct
+Baujahr,bis 1918,0
+Baujahr,1919-1945,-7
+Baujahr,1946-1977,-10
+Baujahr,1978-1984,-5
+Baujahr,1985-1995,-1
+Baujahr,1996-2004,6
+Baujahr,2005-2012,12
+Baujahr,2013-2018,19
+Baujahr,2019-2023,24
+Modernisierung,Vollsanierung Wohnung oder Gebaeude Baujahr vor 1990 seit 2013,11
+Modernisierung,Teilmodernisierung seit 2013 (mind. 3 Massnahmen),6
+Ausstattung,Sanitaerausstattung gehoben (mind. 3 Kriterien),6
+Ausstattung,Einbaukueche mind. 3 Elektrogeraete ohne Mietzuschlag,4
+Ausstattung,Terrasse oder Dachterrasse,6
+Ausstattung,Aufzug in Gebaeude mit weniger als 5 Stockwerken,7
+Ausstattung,Hochwertiger Boden Parkett/Dielen/Stein ueberwiegend,3
+Ausstattung,Energiebedarfsklasse F/G/H oder >=200 kWh/m2a,-9
+Ausstattung,Teppich/PVC/Linoleum-Boden unmodernisiert seit 2013,-11
+Lage,Zone A,0
+Lage,Zone B,-7
+Lage,Zone C,-10

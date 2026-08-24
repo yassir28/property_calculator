@@ -1,0 +1,13 @@
+month,university_semester_status,cruise_season_active,tourist_demand_level,major_events,notes
+January,Wintersemester Vorlesungszeit,no,low,,Students present - long-term rental demand steady
+February,Wintersemester Pruefungs-/vorlesungsfreie Zeit,no,low,,Semester break begins - some student turnover
+March,Wintersemester vorlesungsfrei,partial (late month),low-medium,Ostern (variable date),Cruise season typically starts late March
+April,Sommersemester Vorlesungszeit,yes,medium,Ostern (if in April),Students return - dual demand (rentals + early tourists)
+May,Sommersemester Vorlesungszeit,yes,medium-high,,Spring cruise season ramps up
+June,Sommersemester Vorlesungszeit,yes,high,Europaeische Wochen begins (~late June),Festival season starts, exact dates vary yearly
+July,Sommersemester vorlesungsfrei (from ~mid-July),yes,high,Europaeische Wochen ongoing,Students leave for summer break, STR demand peaks
+August,Sommersemester vorlesungsfrei,yes,very high,Europaeische Wochen ends (~early August),Peak tourist season, lowest student presence
+September,Sommersemester vorlesungsfrei,yes,high,,Cruise season still strong, students not yet back
+October,Wintersemester Vorlesungszeit begins,partial (winding down),medium,,Students return - long-term rental demand spikes
+November,Wintersemester Vorlesungszeit,no,low-medium,Christkindlmarkt setup/start (late Nov),Cruise season ends, Christmas market draws some tourism
+December,Wintersemester Vorlesungszeit (until Christmas break),no,medium,Passauer Christkindlmarkt,Christmas market tourism, students present until break

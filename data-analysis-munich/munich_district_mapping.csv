@@ -1,0 +1,149 @@
+stadtteil,stadtbezirk,geographic_zone,price_tier
+Altstadt,Altstadt-Lehel,City Center,Premium
+Lehel,Altstadt-Lehel,City Center,Premium
+Graggenau,Altstadt-Lehel,City Center,Premium
+Kreuzviertel,Altstadt-Lehel,City Center,Premium
+Lehel / Englischer Garten,Altstadt-Lehel,City Center,Premium
+Lehel / Maximilianeum,Altstadt-Lehel,City Center,Premium
+Deutsches Museum / Altstadt-Lehel,Altstadt-Lehel,City Center,Premium
+Ludwigsvorstadt,Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Isarvorstadt,Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Ludwigsvorstadt-Kliniken,Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Glockenbachviertel,Ludwigsvorstadt-Isarvorstadt,City Center,Premium
+Glockenbach,Ludwigsvorstadt-Isarvorstadt,City Center,Premium
+Gärtnerplatzviertel,Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Schlachthofviertel,Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Am Schlachthof,Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Schlachthofviertel / Ludwigsvorstadt-Isarvorstadt,Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Ludwigsvorstadt-Isarvorstadt (Am Schlachthof),Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Am alten südlichen Friedhof,Ludwigsvorstadt-Isarvorstadt,City Center,Upscale
+Bahnhofsviertel,Ludwigsvorstadt-Isarvorstadt,City Center,Mid-Range
+Augustenstraße / Nähe Hauptbahnhof,Ludwigsvorstadt-Isarvorstadt,City Center,Mid-Range
+Maxvorstadt,Maxvorstadt,North-Central,Premium
+Neuschwabing / Maxvorstadt,Maxvorstadt,North-Central,Premium
+Schwabing-West (Maxvorstadt),Maxvorstadt,North-Central,Premium
+Neuhausen / Maxvorstadt,Maxvorstadt,North-Central,Premium
+Schwabing-West,Schwabing-West,North-Central,Premium
+Neuschwabing,Schwabing-West,North-Central,Premium
+Schwabing-West / Neuschwabing,Schwabing-West,North-Central,Premium
+Am Luitpoldpark,Schwabing-West,North-Central,Premium
+Schwabing-West / Am Luitpoldpark,Schwabing-West,North-Central,Premium
+Schwabing / Am Luitpoldpark,Schwabing-West,North-Central,Premium
+Schwabing-West / Luitpoldpark,Schwabing-West,North-Central,Premium
+Am Luitpoldpark / Schwabing-West,Schwabing-West,North-Central,Premium
+Schwabing-West / Münchner Freiheit,Schwabing-West,North-Central,Premium
+Au,Au-Haidhausen,East-Central,Upscale
+Haidhausen,Au-Haidhausen,East-Central,Upscale
+Obere Au,Au-Haidhausen,East-Central,Upscale
+Untere Au,Au-Haidhausen,East-Central,Upscale
+Au-Haidhausen (Obere Au),Au-Haidhausen,East-Central,Upscale
+Obere Au / Haidhausen,Au-Haidhausen,East-Central,Upscale
+Haidhausen Süd,Au-Haidhausen,East-Central,Upscale
+Obere Isarau,Au-Haidhausen,East-Central,Upscale
+Sendling,Sendling,South,Mid-Range
+Untersendling,Sendling,South,Mid-Range
+Mittersendling,Sendling,South,Mid-Range
+Altsendling,Sendling,South,Mid-Range
+Altsendling / Sendlinger Feld,Sendling,South,Mid-Range
+Sendling-Westpark,Sendling-Westpark,South-West,Mid-Range
+Westpark,Sendling-Westpark,South-West,Mid-Range
+Schwanthalerhöhe,Schwanthalerhöhe,West,Mid-Range
+Westend,Schwanthalerhöhe,West,Mid-Range
+Neuhausen,Neuhausen-Nymphenburg,North-West,Upscale
+Nymphenburg,Neuhausen-Nymphenburg,North-West,Upscale
+Neuhausen / Dom Pedro,Neuhausen-Nymphenburg,North-West,Upscale
+Dom Pedro,Neuhausen-Nymphenburg,North-West,Upscale
+Neuhausen-Nymphenburg (Dom Pedro),Neuhausen-Nymphenburg,North-West,Upscale
+Moosach,Moosach,North-West,Affordable
+Alt-Moosach,Moosach,North-West,Affordable
+Moosach-Bahnhof,Moosach,North-West,Affordable
+Alt-Moosach (OEZ),Moosach,North-West,Affordable
+Alt-Moosach / Olympiapark,Moosach,North-West,Affordable
+Milbertshofen,Milbertshofen-Am Hart,North,Affordable
+Am Hart,Milbertshofen-Am Hart,North,Affordable
+Milbertshofen / Nähe BMW,Milbertshofen-Am Hart,North,Affordable
+Am Riesenfeld,Milbertshofen-Am Hart,North,Affordable
+Olympiapark / Am Riesenfeld,Milbertshofen-Am Hart,North,Affordable
+Balanstraße-West,Milbertshofen-Am Hart,North,Affordable
+Schwabing,Schwabing-Freimann,North-Central,Premium
+Altschwabing,Schwabing-Freimann,North-Central,Premium
+Schwabing-Ost,Schwabing-Freimann,North-Central,Premium
+Schwabing / Münchner Freiheit,Schwabing-Freimann,North-Central,Premium
+Schwabing (Münchner Freiheit),Schwabing-Freimann,North-Central,Premium
+Altschwabing / Münchner Freiheit,Schwabing-Freimann,North-Central,Premium
+Schwabing / Alte Heide-Hirschau,Schwabing-Freimann,North-Central,Premium
+Freimann,Schwabing-Freimann,North-East,Upscale
+Neufreimann,Schwabing-Freimann,North-East,Upscale
+Neufreimann (Leopoldstraße),Schwabing-Freimann,North-East,Upscale
+Schwabing / Leopoldstraße (Neufreimann),Schwabing-Freimann,North-East,Upscale
+Freimann / Obere Isarau,Schwabing-Freimann,North-East,Upscale
+Bogenhausen,Bogenhausen,East,Premium
+Parkstadt,Bogenhausen,East,Premium
+Bogenhausen / Parkstadt,Bogenhausen,East,Premium
+Parkstadt / Bogenhausen,Bogenhausen,East,Premium
+Oberföhring,Bogenhausen,East,Premium
+Steinhausen,Bogenhausen,East,Premium
+Johanneskirchen,Bogenhausen,East,Affordable
+Englschalking,Bogenhausen,East,Affordable
+Daglfing,Bogenhausen,East,Affordable
+Denning,Bogenhausen,East,Affordable
+Zamdorf,Bogenhausen,East,Affordable
+Berg am Laim,Berg am Laim,East,Affordable
+Josephsburg,Berg am Laim,East,Affordable
+Trudering,Trudering-Riem,East,Affordable
+Trudering-Riem,Trudering-Riem,East,Affordable
+Gartenstadt Trudering,Trudering-Riem,East,Affordable
+Riem,Trudering-Riem,East,Affordable
+Messestadt Riem,Trudering-Riem,East,Affordable
+Messestadt Riem (Willy-Brandt-Allee),Trudering-Riem,East,Affordable
+Ramersdorf,Ramersdorf-Perlach,South-East,Affordable
+Perlach,Ramersdorf-Perlach,South-East,Affordable
+Neuperlach,Ramersdorf-Perlach,South-East,Affordable
+Altperlach,Ramersdorf-Perlach,South-East,Affordable
+Altperlach / Neuperlach,Ramersdorf-Perlach,South-East,Affordable
+Ramersdorf / Giesing,Ramersdorf-Perlach,South-East,Affordable
+Echarding,Ramersdorf-Perlach,South-East,Affordable
+Obergiesing,Obergiesing-Fasangarten,South-East,Affordable
+Fasangarten,Obergiesing-Fasangarten,South-East,Affordable
+Fasangarten / Südgiesing,Obergiesing-Fasangarten,South-East,Affordable
+Giesing,Obergiesing-Fasangarten,South-East,Affordable
+Untergiesing,Untergiesing-Harlaching,South,Affordable
+Harlaching,Untergiesing-Harlaching,South,Mid-Range
+Siebenbrunn,Untergiesing-Harlaching,South,Affordable
+Siebenbrunn / Untergiesing,Untergiesing-Harlaching,South,Affordable
+Thalkirchen,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,South,Mid-Range
+Thalkirchen (Isar/Flaucher),Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,South,Mid-Range
+Thalkirchen / Sendlinger Feld,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,South,Mid-Range
+Obersendling,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,South,Mid-Range
+Forstenried,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,South,Mid-Range
+Fürstenried,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,South,Mid-Range
+Solln,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,South,Mid-Range
+Solln (Prinz-Ludwig-Höhe),Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,South,Mid-Range
+Hadern,Hadern,South-West,Mid-Range
+Neuhadern,Hadern,South-West,Mid-Range
+Großhadern,Hadern,South-West,Mid-Range
+Pasing,Pasing-Obermenzing,West,Mid-Range
+Pasing / Am Westbad,Pasing-Obermenzing,West,Mid-Range
+Pasing-Obermenzing / Neupasing,Pasing-Obermenzing,West,Mid-Range
+Obermenzing,Pasing-Obermenzing,West,Mid-Range
+Neupasing,Pasing-Obermenzing,West,Mid-Range
+Aubing,Aubing-Lochhausen-Langwied,West,Affordable
+Lochhausen,Aubing-Lochhausen-Langwied,West,Affordable
+Langwied,Aubing-Lochhausen-Langwied,West,Affordable
+Allach,Allach-Untermenzing,North-West,Affordable
+Untermenzing,Allach-Untermenzing,North-West,Affordable
+Feldmoching,Feldmoching-Hasenbergl,North,Affordable
+Hasenbergl,Feldmoching-Hasenbergl,North,Affordable
+Laim,Laim,West,Mid-Range
+Laim (St. Ulrich),Laim,West,Mid-Range
+St. Ulrich,Laim,West,Mid-Range
+St. Ulrich / Laim,Laim,West,Mid-Range
+Friedenheim,Laim,West,Mid-Range
+Garching bei München,Outside Munich,Surrounding Area,Surrounding
+Fürstenfeldbruck,Outside Munich,Surrounding Area,Surrounding
+"Olching, Fürstenfeldbruck (Kreis)",Outside Munich,Surrounding Area,Surrounding
+"Oberschweinbach, Fürstenfeldbruck (Kreis)",Outside Munich,Surrounding Area,Surrounding
+Grasbrunn (Neukeferloh) (Kreis),Outside Munich,Surrounding Area,Surrounding
+Neubiberg (Kreis),Outside Munich,Surrounding Area,Surrounding
+Sauerlach (Kreis),Outside Munich,Surrounding Area,Surrounding
+Unterschleißheim (Lohhof) (Kreis),Outside Munich,Surrounding Area,Surrounding

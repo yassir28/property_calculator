@@ -1,0 +1,7 @@
+region_tier,price_per_m2_low,price_per_m2_high,notes,source,last_checked
+Premium Central,10000,13000,"Upper bound open-ended (13000+/m2). Districts: Lehel, Bogenhausen/Parkstadt, Oberfoehring, Steinhausen, Glockenbach(viertel)",hardcoded in reals.ipynb region_mapping comments (original source not recorded),2026-08-09
+Upscale Central,8300,12000,"Districts: Schwabing, Schwabing-West, Neuschwabing, Maxvorstadt, Au-Haidhausen, Neuhausen, Ludwigsvorstadt-Isarvorstadt",hardcoded in reals.ipynb region_mapping comments (original source not recorded),2026-08-09
+Mid-Range,7000,9000,"Districts: Sendling, Obersendling, Forstenried, Solln, Pasing-Obermenzing, Hadern, Laim",hardcoded in reals.ipynb region_mapping comments (original source not recorded),2026-08-09
+Affordable (South/East),6500,8500,"Districts: Obergiesing, Giesing, Ramersdorf-Perlach, Berg am Laim, Trudering-Riem",hardcoded in reals.ipynb region_mapping comments (original source not recorded),2026-08-09
+Affordable (North/West),6500,8000,"Districts: Moosach, Milbertshofen-Am Hart",hardcoded in reals.ipynb region_mapping comments (original source not recorded),2026-08-09
+Surrounding Area,,,"Outside Munich city limits (Landkreis) - Garching, Fuerstenfeldbruck, Grasbrunn, Neubiberg, Sauerlach, Unterschleissheim. No price range given in source comments.",hardcoded in reals.ipynb region_mapping comments (original source not recorded),2026-08-09

@@ -1,0 +1,12 @@
+parameter,value
+gueltig_ab,2026-01-01
+typ,qualifizierter Mietspiegel gem. Paragraph 558d BGB
+basis,Fortschreibung des Mietspiegels 2024 per VPI
+vpi_basis_2024-01,117.6
+vpi_aktualisiert_2025-09,122.6
+vpi_anpassung_pct,4.25
+geltungsbereich_wohnflaeche_min_m2,25
+geltungsbereich_wohnflaeche_max_m2,150
+zwei_drittel_spanne_pct,17
+naechste_fortschreibung_erwartet,2028-01-01
+online_rechner,www.mietspiegel-passau.de
